@@ -14,6 +14,18 @@ from dictionary_crawler.models.cambridge import (
     CambridgeCollocation,
     CambridgePage,
 )
+from dictionary_crawler.models.oxford import (
+    OxfordLearnersExample,
+    OxfordLearnersSenseCollocation,
+    OxfordLearnersSenseTopic,
+    OxfordLearnersSense,
+    OxfordLearnersPronunciation,
+    OxfordLearnersDefinitionVerbForm,
+    OxfordLearnersIdiomSense,
+    OxfordLearnersIdiom,
+    OxfordLearnersDefinition,
+    OxfordLearnersPage,
+)
 
 __all__ = [
     "CEFRLevel",
@@ -30,4 +42,14 @@ __all__ = [
     "CambridgeExample",
     "CambridgeCollocation",
     "CambridgePage",
+    "OxfordLearnersExample",
+    "OxfordLearnersSenseCollocation",
+    "OxfordLearnersSenseTopic",
+    "OxfordLearnersSense",
+    "OxfordLearnersPronunciation",
+    "OxfordLearnersDefinitionVerbForm",
+    "OxfordLearnersIdiomSense",
+    "OxfordLearnersIdiom",
+    "OxfordLearnersDefinition",
+    "OxfordLearnersPage",
 ]

@@ -1,5 +1,5 @@
 from dictionary_crawler.base import BaseCrawler
-from dictionary_crawler.crawlers import CambridgeCrawler
+from dictionary_crawler.crawlers import CambridgeCrawler, OxfordLearnersCrawler
 from dictionary_crawler.exceptions import (
     DictionaryException,
     DictionaryFetchException,
@@ -9,6 +9,11 @@ from dictionary_crawler.exceptions import (
     CambridgeFetchException,
     CambridgeParseException,
     CambridgeWordNotFoundException,
+    OxfordLearnersException,
+    OxfordLearnersFetchException,
+    OxfordLearnersParseException,
+    OxfordLearnersWordNotFoundException,
+    OxfordLearnersUnexpectedContent,
 )
 from dictionary_crawler.http import create_client
 from dictionary_crawler.utils import generate_link
@@ -27,11 +32,22 @@ from dictionary_crawler.models import (
     CambridgeExample,
     CambridgeCollocation,
     CambridgePage,
+    OxfordLearnersExample,
+    OxfordLearnersSenseCollocation,
+    OxfordLearnersSenseTopic,
+    OxfordLearnersSense,
+    OxfordLearnersPronunciation,
+    OxfordLearnersDefinitionVerbForm,
+    OxfordLearnersIdiomSense,
+    OxfordLearnersIdiom,
+    OxfordLearnersDefinition,
+    OxfordLearnersPage,
 )
 
 __all__ = [
     "BaseCrawler",
     "CambridgeCrawler",
+    "OxfordLearnersCrawler",
     "create_client",
     "generate_link",
     "DictionaryException",
@@ -42,6 +58,11 @@ __all__ = [
     "CambridgeFetchException",
     "CambridgeParseException",
     "CambridgeWordNotFoundException",
+    "OxfordLearnersException",
+    "OxfordLearnersFetchException",
+    "OxfordLearnersParseException",
+    "OxfordLearnersWordNotFoundException",
+    "OxfordLearnersUnexpectedContent",
     "CEFRLevel",
     "CambridgeSectionType",
     "CambridgeDefinitionExample",
@@ -56,4 +77,14 @@ __all__ = [
     "CambridgeExample",
     "CambridgeCollocation",
     "CambridgePage",
+    "OxfordLearnersExample",
+    "OxfordLearnersSenseCollocation",
+    "OxfordLearnersSenseTopic",
+    "OxfordLearnersSense",
+    "OxfordLearnersPronunciation",
+    "OxfordLearnersDefinitionVerbForm",
+    "OxfordLearnersIdiomSense",
+    "OxfordLearnersIdiom",
+    "OxfordLearnersDefinition",
+    "OxfordLearnersPage",
 ]

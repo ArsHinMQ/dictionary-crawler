@@ -36,3 +36,23 @@ class CambridgeWordNotFoundException(DictionaryWordNotFoundException, CambridgeE
 
 class CambridgeParseException(DictionaryParseException, CambridgeException):
     pass
+
+
+class OxfordLearnersException(DictionaryException):
+    pass
+
+
+class OxfordLearnersFetchException(DictionaryFetchException, OxfordLearnersException):
+    pass
+
+
+class OxfordLearnersWordNotFoundException(DictionaryWordNotFoundException, OxfordLearnersException):
+    pass
+
+
+class OxfordLearnersParseException(DictionaryParseException, OxfordLearnersException):
+    pass
+
+
+class OxfordLearnersUnexpectedContent(OxfordLearnersException):
+    pass
