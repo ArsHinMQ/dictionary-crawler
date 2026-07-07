@@ -11,7 +11,7 @@ from dictionary_crawler.exceptions import (
     OxfordLearnersWordNotFoundException,
 )
 from dictionary_crawler.models.common import CEFRLevel
-from dictionary_crawler.models.oxford import (
+from dictionary_crawler.models.oxford_learners import (
     OxfordLearnersDefinition,
     OxfordLearnersDefinitionVerbForm,
     OxfordLearnersExample,

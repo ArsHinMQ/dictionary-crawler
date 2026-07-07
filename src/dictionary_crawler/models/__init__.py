@@ -14,7 +14,7 @@ from dictionary_crawler.models.cambridge import (
     CambridgeCollocation,
     CambridgePage,
 )
-from dictionary_crawler.models.oxford import (
+from dictionary_crawler.models.oxford_learners import (
     OxfordLearnersExample,
     OxfordLearnersSenseCollocation,
     OxfordLearnersSenseTopic,
