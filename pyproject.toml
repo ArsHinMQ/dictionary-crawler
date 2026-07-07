@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "dictionary-crawler"
-version = "0.1.0"
+version = "0.1.1"
 description = "A Python package for crawling Cambridge and OxfordLearners dictionaries"
 readme = "README.md"
 requires-python = ">=3.10"
@@ -41,5 +41,5 @@ asyncio_mode = "auto"
 testpaths = ["tests"]
 
 [project.urls]
-Homepage = "https://github.com/Arshin/dictionary-crawler"
-Issues = "https://github.com/Arshin/dictionary-crawler/issues"
+Homepage = "https://github.com/ArshinMQ/dictionary-crawler"
+Issues = "https://github.com/ArshinMQ/dictionary-crawler/issues"
